@@ -9,14 +9,14 @@ The **Click Counter** is an interactive React web application designed to demons
 * **Event Handling:** Connects a custom class method (`onIncrement`) directly to the button's `onClick` listener using ES6 arrow function syntax, eliminating the need for manual binding in a constructor.
 * **Modular Design:** Follows standard React best practices by decoupling the logic (`index.js`) from the visual presentation layer (`index.css`) for cleaner, more maintainable code.
 
-1. Clone the project repository (replace with your actual URL)
+1. Clone the project repository (replace with your actual URL):
 git clone <your-repository-url>
 
-2. Navigate into the project directory
+2. Navigate into the project directory:
 cd click-counter-app
 
-3. Install all necessary dependencies specified in package.json
+3. Install all necessary dependencies specified in package.json:
 npm install
 
-4. Start the local development server
+4. Start the local development server:
 npm start
