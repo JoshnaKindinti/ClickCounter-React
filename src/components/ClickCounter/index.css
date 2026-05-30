@@ -1,0 +1,50 @@
+/* Write your CSS here */
+.container {
+    background-color:  #f1f5f8;
+    font-family: "Roboto";
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    width: 100%;
+    text-align: center;
+    padding: 10px;
+    margin: 10px
+}
+.heading{
+    font-size: 45px;
+    color: #2d3a35;
+    font-weight: bold;
+}
+.count{
+    color:  #c20a72;
+    font-size: 50px;
+}
+.description{
+    color: #2d3a35;
+    font-size: 20px;
+}
+.button{
+    background-color: #007bff;
+    color: #ffffff;
+    border-radius: 10px;
+    border: none;
+    
+    padding: 10px 20px 10px 20px;
+    font-size: 18px;
+}
+@media screen and (max-width: 576px){
+    .heading{
+        font-size: 32px;
+    }
+    .count{
+        font-size: 32px;
+    }
+    .description{
+        font-size: 15px;
+    }
+    .button{
+        font-size: 15px;
+    }
+}
